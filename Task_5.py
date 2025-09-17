@@ -1,0 +1,6 @@
+s1 = input()
+s2 = input()
+s3 = input()
+symbols = set(s1 + s2 + s3)
+result = ''.join(i for i in symbols if (i in s1) + (i in s2) + (i in s3) == 1)
+print(result)
